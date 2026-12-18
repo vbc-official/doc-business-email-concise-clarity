@@ -1,0 +1,17 @@
+{
+  "name": "doc-business-email-concise-clarity",
+  "displayName": "Writing Concise, High-Response Business Emails and Async Updates (Viết email công việc và cập nhật Async súc tích, tỷ lệ phản hồi cao)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/doc-business-email-concise-clarity",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Writing Concise, High-Response Business Emails and Async Updates | Viết email công việc và cập nhật Async súc tích, tỷ lệ phản hồi cao - Soạn email công việc, thông báo Slack và cập",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply doc-business-email-concise-clarity (Viết email công việc và cập nhật Async súc tích, tỷ lệ phản hồi cao) to my current task",
+    "Validate inputs and checklist for doc-business-email-concise-clarity"
+  ]
+}
